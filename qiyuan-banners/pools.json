@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "version": "2026-12-17-01",
+  "updatedAt": "2026-12-17T18:00:00+08:00",
+  "notice": "祈愿纪元云端当期卡池配置（torionsgeofa-source/foronly · qiyuan-banners/pools.json）：改本文件并提交即可替换当期 UP 池。",
+  "defaults": {
+    "singleCost": 160,
+    "tenCost": 1600,
+    "character": {
+      "pity5": 90,
+      "softPityStart": 74,
+      "softPityStep": 6,
+      "bigGuarantee": 180,
+      "bigGuaranteeCarry": true,
+      "fourStarRate": 5.1,
+      "fourStarPity": 10,
+      "dupeCrystal": { "5": 40, "4": 20, "3": 10 }
+    },
+    "weapon": {
+      "pity5": 80,
+      "softPityStart": 63,
+      "softPityStep": 5.5,
+      "fatePoint": true,
+      "fateCarry": true,
+      "fourStarRate": 6,
+      "fourStarPity": 10
+    }
+  },
+  "heroes": {},
+  "weapons": {},
+  "pools": [
+    {
+      "id": "standard-char",
+      "type": "character",
+      "name": "常驻祈愿 · 星辉长明",
+      "subtitle": "常驻角色池",
+      "pityGroup": "character-standard",
+      "up5": ["凯尔·逐影", "莉亚·星火"],
+      "up4": ["布洛克·石盾", "艾莉娅·晨星"],
+      "pool5": ["凯尔·逐影", "莉亚·星火"],
+      "pool4": ["布洛克·石盾", "艾莉娅·晨星"],
+      "pool3": [],
+      "rulesText": "常驻角色池：90 抽必出五星；四星 5.1%，十连必出四星；抽卡记录保留 20 条。",
+      "bannerImage": "",
+      "theme": "gold"
+    },
+    {
+      "id": "weapon-current",
+      "type": "weapon",
+      "name": "专武祈愿 · 铸星",
+      "subtitle": "专武池",
+      "pityGroup": "weapon-standard",
+      "up5": ["暮影双刃", "星火之杖", "风暴战锤"],
+      "up4": ["铁炉堡壁垒", "晨星圣契", "影牙短匕"],
+      "pool5": ["暮影双刃", "星火之杖", "风暴战锤"],
+      "pool4": ["铁炉堡壁垒", "晨星圣契", "影牙短匕"],
+      "pool3": [],
+      "fateList": ["暮影双刃", "星火之杖", "风暴战锤"],
+      "rulesText": "专武池：80 抽必出五星专武；四星 6%；可定轨一把五星专武；重复专武精炼 +1（1~5）。",
+      "bannerImage": "",
+      "theme": "arcane"
+    }
+  ]
+}

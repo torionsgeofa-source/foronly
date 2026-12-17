@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/qiyuan-banners/pools.schema.json",
+  "title": "祈愿纪元 · 云端当期卡池 pools.json",
+  "type": "object",
+  "required": ["schema", "version", "updatedAt", "defaults", "pools"],
+  "properties": {
+    "schema": { "const": 1 },
+    "version": { "type": "string", "minLength": 1 },
+    "updatedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}([+-]\\d{2}:\\d{2}|Z)$" },
+    "notice": { "type": "string" },
+    "defaults": {
+      "type": "object",
+      "required": ["singleCost", "tenCost", "character", "weapon"],
+      "properties": {
+        "singleCost": { "type": "number", "minimum": 0 },
+        "tenCost": { "type": "number", "minimum": 0 },
+        "character": {
+          "type": "object",
+          "required": ["pity5", "softPityStart", "softPityStep", "fourStarRate", "fourStarPity"],
+          "properties": {
+            "pity5": { "type": "integer", "minimum": 10, "maximum": 200 },
+            "softPityStart": { "type": "integer", "minimum": 1, "maximum": 199 },
+            "softPityStep": { "type": "number", "minimum": 0.1, "maximum": 100 },
+            "bigGuarantee": { "type": "integer", "minimum": 0, "maximum": 400 },
+            "bigGuaranteeCarry": { "type": "boolean" },
+            "fourStarRate": { "type": "number", "minimum": 0.1, "maximum": 100 },
+            "fourStarPity": { "type": "integer", "minimum": 1, "maximum": 50 },
+            "dupeCrystal": {
+              "type": "object",
+              "properties": {
+                "5": { "type": "integer", "minimum": 0 },
+                "4": { "type": "integer", "minimum": 0 },
+                "3": { "type": "integer", "minimum": 0 }
+              }
+            }
+          }
+        },
+        "weapon": {
+          "type": "object",
+          "required": ["pity5", "softPityStart", "softPityStep", "fourStarRate", "fourStarPity"],
+          "properties": {
+            "pity5": { "type": "integer", "minimum": 10, "maximum": 200 },
+            "softPityStart": { "type": "integer", "minimum": 1, "maximum": 199 },
+            "softPityStep": { "type": "number", "minimum": 0.1, "maximum": 100 },
+            "fatePoint": { "type": "boolean" },
+            "fateCarry": { "type": "boolean" },
+            "fourStarRate": { "type": "number", "minimum": 0.1, "maximum": 100 },
+            "fourStarPity": { "type": "integer", "minimum": 1, "maximum": 50 }
+          }
+        }
+      }
+    },
+    "heroes": {
+      "type": "object",
+      "description": "可选：远程附带的新英雄定义（键名=英雄键名；字段同 formal-heroes/hero-template.yaml 与 HeroDef）",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "name", "rarity", "role", "element", "base", "skills"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]{2,40}$" },
+          "name": { "type": "string", "minLength": 1 },
+          "version": { "type": "string" },
+          "baseName": { "type": "string" },
+          "gender": { "const": "女" },
+          "rarity": { "enum": [4, 5] },
+          "title": { "type": "string" },
+          "role": { "enum": ["坦克", "治疗", "输出"] },
+          "element": { "enum": ["物理", "圣光", "暗影", "奥术", "邪能", "自然", "死亡"] },
+          "weaponType": { "enum": ["单手武器", "匕首", "法杖", "长柄武器", "弓"] },
+          "era": { "type": "string" },
+          "icon": { "type": "string" },
+          "color": { "type": "string" },
+          "basicRange": { "enum": [1, 4] },
+          "tags": { "type": "object" },
+          "base": {
+            "type": "object",
+            "required": ["hp", "atk", "def", "speed"],
+            "properties": {
+              "hp": { "type": "number" },
+              "atk": { "type": "number" },
+              "def": { "type": "number" },
+              "speed": { "type": "number" }
+            }
+          },
+          "skills": { "type": "array" },
+          "constellations": { "type": "array" }
+        }
+      }
+    },
+    "weapons": {
+      "type": "object",
+      "description": "可选：远程附带的新武器定义（键名=武器名）",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["名称", "星级", "武器类型"],
+        "properties": {
+          "名称": { "type": "string" },
+          "星级": { "enum": [4, 5] },
+          "武器类型": { "enum": ["单手武器", "匕首", "法杖", "长柄武器", "弓"] },
+          "配套英雄键名": { "type": "string" },
+          "是否通用": { "type": "boolean" },
+          "描述": { "type": "string" }
+        }
+      }
+    },
+    "pools": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/pool" }
+    }
+  },
+  "$defs": {
+    "pool": {
+      "type": "object",
+      "required": ["id", "type", "name", "pityGroup", "up5", "pool5"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,48}$" },
+        "type": { "enum": ["character", "character-limited", "weapon", "novice"] },
+        "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "subtitle": { "type": "string", "maxLength": 30 },
+        "pityGroup": { "type": "string", "minLength": 1, "maxLength": 48 },
+        "up5": { "type": "array", "items": { "type": "string" } },
+        "up4": { "type": "array", "items": { "type": "string" } },
+        "upRate": {
+          "type": "object",
+          "description": "同稀有度多 UP 的命中权重（相对值，默认等权）",
+          "properties": {
+            "five": { "type": "number", "minimum": 0 },
+            "four": { "type": "number", "minimum": 0 }
+          }
+        },
+        "pool5": { "type": "array", "items": { "type": "string" } },
+        "pool4": { "type": "array", "items": { "type": "string" } },
+        "pool3": { "type": "array", "items": { "type": "string" } },
+        "fateList": { "type": "array", "items": { "type": "string" } },
+        "rulesText": { "type": "string", "maxLength": 600 },
+        "bannerImage": { "type": "string" },
+        "theme": { "enum": ["gold", "arcane", "crimson", "jade"] },
+        "cost": {
+          "type": "object",
+          "properties": {
+            "single": { "type": "number", "minimum": 0 },
+            "ten": { "type": "number", "minimum": 0 },
+            "currency": { "enum": ["星辉石", "星辉残晶"] }
+          }
+        }
+      }
+    }
+  }
+}
