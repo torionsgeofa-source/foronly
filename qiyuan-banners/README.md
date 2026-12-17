@@ -1,4 +1,4 @@
-# 祈愿纪元 · 云端卡池配置仓库（GitHub）
+﻿# 祈愿纪元 · 云端卡池配置仓库（GitHub）
 
 《艾泽拉斯：祈愿纪元》的**云端当期卡池配置**：作者在 GitHub 上改 `pools.json`（换当期 UP 英雄/武器、改池名、改概率/保底/图片等）并提交，玩家卡端读取后**立刻按新配置展示当期卡池**，不需要重新打包角色卡。
 
@@ -74,7 +74,7 @@ qiyuan-banners/
   "pools": [
     {
       "id": "standard-char",        // 唯一 id；换期建议保留旧 id 或换新 id（保底按 pityGroup 存，不按 id）
-      "type": "character",          // character(常驻角色) | character-limited(限定角色) | weapon(专武) | novice(新手)
+      "type": "character-standard", // character-standard 常驻角色池 | character-up UP角色池 | weapon-standard 常驻武器池 | weapon-up UP武器池 | novice 新手
       "name": "常驻祈愿 · 星辉长明",
       "subtitle": "常驻角色池",
       "pityGroup": "character-standard", // 同组共享保底（小保底/大保底/四星保底）；不同组独立
@@ -89,7 +89,7 @@ qiyuan-banners/
     },
     {
       "id": "limited-current",      // ← 当期 UP 池：作者每次换池改这里
-      "type": "character-limited",
+      "type": "character-up",
       "name": "限定祈愿 · <当期卡池名>",
       "subtitle": "限定角色池",
       "pityGroup": "character-limited", // 保持同组 = 限定池跨期继承 90/180 保底；想要每期独立就改成新组名
@@ -104,7 +104,7 @@ qiyuan-banners/
     },
     {
       "id": "weapon-current",       // ← 当期专武池：可只把本期 UP 专武列进 up5/fateList
-      "type": "weapon",
+      "type": "weapon-standard",
       "name": "专武祈愿 · 铸星",
       "subtitle": "专武池",
       "pityGroup": "weapon-standard",

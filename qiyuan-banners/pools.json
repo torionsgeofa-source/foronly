@@ -30,10 +30,11 @@
   "weapons": {},
   "pools": [
     {
-      "id": "standard-char",
-      "type": "character",
+      "id": "standard-character",
+      "type": "character-standard",
       "name": "常驻祈愿 · 星辉长明",
       "subtitle": "常驻角色池",
+      "enabled": true,
       "pityGroup": "character-standard",
       "up5": ["凯尔·逐影", "莉亚·星火"],
       "up4": ["布洛克·石盾", "艾莉娅·晨星"],
@@ -45,10 +46,11 @@
       "theme": "gold"
     },
     {
-      "id": "weapon-current",
-      "type": "weapon",
-      "name": "专武祈愿 · 铸星",
-      "subtitle": "专武池",
+      "id": "standard-weapon",
+      "type": "weapon-standard",
+      "name": "常驻祈愿 · 铸星",
+      "subtitle": "常驻武器池",
+      "enabled": true,
       "pityGroup": "weapon-standard",
       "up5": ["暮影双刃", "星火之杖", "风暴战锤"],
       "up4": ["铁炉堡壁垒", "晨星圣契", "影牙短匕"],
@@ -56,9 +58,43 @@
       "pool4": ["铁炉堡壁垒", "晨星圣契", "影牙短匕"],
       "pool3": [],
       "fateList": ["暮影双刃", "星火之杖", "风暴战锤"],
-      "rulesText": "专武池：80 抽必出五星专武；四星 6%；可定轨一把五星专武；重复专武精炼 +1（1~5）。",
+      "rulesText": "常驻武器池：80 抽必出五星专武；四星 6%；可定轨一把五星专武；重复专武精炼 +1（1~5）。",
       "bannerImage": "",
       "theme": "arcane"
+    },
+    {
+      "id": "up-character-arthas",
+      "type": "character-up",
+      "name": "UP 祈愿 · 平行之冠",
+      "subtitle": "UP 角色池 · 阿尔嘉·米奈希尔",
+      "enabled": false,
+      "pityGroup": "character-limited",
+      "up5": ["阿尔嘉·米奈希尔，巫妖王", "阿尔嘉·米奈希尔，洛丹伦女皇"],
+      "up4": ["法莉嘉，亡灵队长", "玛维妮，亡灵先锋", "法莉嘉，女皇卫队长", "玛维妮，女皇之刃"],
+      "pool5": ["阿尔嘉·米奈希尔，巫妖王", "阿尔嘉·米奈希尔，洛丹伦女皇"],
+      "pool4": ["法莉嘉，亡灵队长", "玛维妮，亡灵先锋", "法莉嘉，女皇卫队长", "玛维妮，女皇之刃"],
+      "pool3": [],
+      "rulesText": "UP 角色池：90 抽小保底、180 抽大保底，保底跨期 UP 角色池继承；UP 五星与四星权重见 upRate；角色档案与技能定义待嵌入 heroes 后启用。",
+      "bannerImage": "",
+      "theme": "crimson",
+      "upRate": { "five": 0.5, "four": 0.25 }
+    },
+    {
+      "id": "up-weapon-arthas",
+      "type": "weapon-up",
+      "name": "UP 祈愿 · 霜誓之兵",
+      "subtitle": "UP 武器池 · 阿尔嘉·米奈希尔",
+      "enabled": false,
+      "pityGroup": "weapon-limited",
+      "up5": [],
+      "up4": [],
+      "pool5": [],
+      "pool4": [],
+      "pool3": [],
+      "fateList": [],
+      "rulesText": "UP 武器池：80 抽必出五星 UP 专武；定轨与保底跨期继承；待作者确定本期专武名称与效果后填入 up5/up4/fateList 并启用。",
+      "bannerImage": "",
+      "theme": "crimson"
     }
   ]
 }

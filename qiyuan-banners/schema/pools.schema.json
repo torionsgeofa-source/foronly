@@ -116,9 +116,10 @@
       "required": ["id", "type", "name", "pityGroup", "up5", "pool5"],
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{1,48}$" },
-        "type": { "enum": ["character", "character-limited", "weapon", "novice"] },
+        "type": { "enum": ["character-standard", "character-up", "weapon-standard", "weapon-up", "novice"] },
         "name": { "type": "string", "minLength": 1, "maxLength": 40 },
         "subtitle": { "type": "string", "maxLength": 30 },
+        "enabled": { "type": "boolean", "default": true },
         "pityGroup": { "type": "string", "minLength": 1, "maxLength": 48 },
         "up5": { "type": "array", "items": { "type": "string" } },
         "up4": { "type": "array", "items": { "type": "string" } },

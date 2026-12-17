@@ -1,4 +1,4 @@
-# 换当期 UP 卡池示例（作者操作）
+﻿# 换当期 UP 卡池示例（作者操作）
 
 ## 情况 A：只换限定池 UP 英雄（保底跨期继承）
 
@@ -7,7 +7,7 @@
 ```json
 {
   "id": "limited-current",
-  "type": "character-limited",
+  "type": "character-up",
   "name": "限定祈愿 · 冰冠之誓",
   "subtitle": "限定角色池",
   "pityGroup": "character-limited",

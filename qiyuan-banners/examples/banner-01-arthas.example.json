@@ -1,7 +1,7 @@
 ﻿{
   "_comment": "第一期限定池示例骨架（待作者补完角色档案/技能/专武后填入；当前 heroes 字段仅为结构占位，不是正式数据）。",
   "id": "limited-arthas-parallel",
-  "type": "character-limited",
+  "type": "character-up",
   "name": "限定祈愿 · <第一期卡池名待定>",
   "subtitle": "平行世界 · 阿尔嘉·米奈希尔",
   "pityGroup": "character-limited",
