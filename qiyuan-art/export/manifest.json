@@ -1,0 +1,296 @@
+{
+  "schema": 1,
+  "name": "艾泽拉斯：祈愿纪元 · 美术资源包",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-17",
+  "base": "https://cdn.jsdelivr.net/gh/torionsgeofa-source/foronly@main/qiyuan-art/export/",
+  "note": "卡端拉取 manifest 并懒加载；空路径/失败回退内置占位。",
+  "heroes": {
+    "阿尔嘉·米奈希尔，巫妖王": {
+      "id": "ajia_lich",
+      "rarity": 5,
+      "element": "死亡",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "阿尔嘉·米奈希尔，洛丹伦女皇": {
+      "id": "ajia_queen",
+      "rarity": 5,
+      "element": "圣光",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "法莉嘉，亡灵队长": {
+      "id": "falijia_captain",
+      "rarity": 4,
+      "element": "死亡",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "玛维妮，亡灵先锋": {
+      "id": "mavini_vanguard",
+      "rarity": 4,
+      "element": "死亡",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "法莉嘉，女皇卫队长": {
+      "id": "falijia_guard",
+      "rarity": 4,
+      "element": "圣光",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "玛维妮，女皇之刃": {
+      "id": "mavini_blade",
+      "rarity": 4,
+      "element": "圣光",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "瓦莉拉·萨古纳尔": {
+      "id": "valeera",
+      "rarity": 5,
+      "element": "暗影",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "玛维·影歌": {
+      "id": "maiev",
+      "rarity": 5,
+      "element": "暗影",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "吉安娜·普罗德摩尔": {
+      "id": "jaina",
+      "rarity": 5,
+      "element": "奥术",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "莉亚德琳": {
+      "id": "liadrin",
+      "rarity": 5,
+      "element": "圣光",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "温蕾萨·风行者": {
+      "id": "vereesa",
+      "rarity": 5,
+      "element": "物理",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "朵拉·铁砧": {
+      "id": "dora_anvil",
+      "rarity": 4,
+      "element": "物理",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "塞琳·月露": {
+      "id": "celine_moondew",
+      "rarity": 4,
+      "element": "自然",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "祖拉·风语": {
+      "id": "zula_windwhisper",
+      "rarity": 4,
+      "element": "自然",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    },
+    "薇丝帕·暗语": {
+      "id": "vespa_darkwhisper",
+      "rarity": 4,
+      "element": "暗影",
+      "avatar": "",
+      "portrait": "",
+      "card": "",
+      "cutin": "",
+      "skill": "",
+      "anim": {
+        "idle": "",
+        "attack": "",
+        "skill": "",
+        "cast": ""
+      },
+      "frames": {}
+    }
+  },
+  "vfx": {
+    "物理": {
+      "atlas": "",
+      "color": "#e0a84f"
+    },
+    "圣光": {
+      "atlas": "",
+      "color": "#ffd166"
+    },
+    "暗影": {
+      "atlas": "",
+      "color": "#a78bfa"
+    },
+    "奥术": {
+      "atlas": "",
+      "color": "#4fb7ff"
+    },
+    "自然": {
+      "atlas": "",
+      "color": "#6ee7b7"
+    },
+    "死亡": {
+      "atlas": "",
+      "color": "#7fd6ff"
+    }
+  },
+  "ui": {
+    "gacha-portal": "",
+    "gacha-card-frame": "",
+    "battle-grid": ""
+  }
+}
