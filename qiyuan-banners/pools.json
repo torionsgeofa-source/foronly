@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2026-12-17-02",
-  "updatedAt": "2026-12-17T21:00:00+08:00",
+  "version": "2026-12-17-03",
+  "updatedAt": "2026-12-17T22:00:00+08:00",
   "notice": "祈愿纪元云端当期卡池配置（torionsgeofa-source/foronly · qiyuan-banners/pools.json）：改本文件并提交即可替换当期 UP 池。",
   "defaults": {
     "singleCost": 160,
@@ -83,18 +83,19 @@
       "id": "up-weapon-arthas",
       "type": "weapon-up",
       "name": "UP 祈愿 · 霜誓之兵",
-      "subtitle": "UP 武器池 · 阿尔嘉·米奈希尔",
-      "enabled": false,
+      "subtitle": "UP 武器池 · 平行之冠",
+      "enabled": true,
       "pityGroup": "weapon-limited",
-      "up5": [],
-      "up4": [],
-      "pool5": [],
-      "pool4": [],
+      "up5": ["霜之哀伤", "圣光的复仇"],
+      "up4": ["残魂之噬", "凛冬裁决", "女皇之誓", "王权终焰"],
+      "pool5": ["霜之哀伤", "圣光的复仇", "瓦莉拉的邪锋短刀", "暗影新月", "安东尼达斯的法杖", "淬血长矛", "索利达尔，群星之怒"],
+      "pool4": ["残魂之噬", "凛冬裁决", "女皇之誓", "王权终焰", "铁砧壁垒", "月露法杖", "风语图腾杖", "低语法杖"],
       "pool3": [],
-      "fateList": [],
-      "rulesText": "UP 武器池：80 抽必出五星 UP 专武；定轨与保底跨期继承；待作者确定本期专武名称与效果后填入 up5/up4/fateList 并启用。",
+      "fateList": ["霜之哀伤", "圣光的复仇"],
+      "rulesText": "UP 武器池：5★ UP 为「霜之哀伤」「圣光的复仇」（各 50%），4★ UP 为「残魂之噬」「凛冬裁决」「女皇之誓」「王权终焰」（50%）；80 抽必出五星专武，未抽到定轨则下个五星必为定轨；定轨与保底跨期继承；非 UP 从常驻专武名单抽取。",
       "bannerImage": "",
-      "theme": "crimson"
+      "theme": "crimson",
+      "upRate": { "five": 0.5, "four": 0.5 }
     }
   ]
 }
